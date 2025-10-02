@@ -1,0 +1,7 @@
+{
+  "name": "Urban Lyrics Generator",
+  "description": "Craft your next hit with the Urban Lyrics Generator. Powered by Naga Codex and Google's Gemini AI, this tool helps you write high-quality rap, hip-hop, and R&B lyrics in the style of legendary artists.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
